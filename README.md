@@ -1,3 +1,5 @@
+![uDraw: Design that thinks in code](banner.png)
+
 # uDraw
 
 [Italiano](#italiano)
