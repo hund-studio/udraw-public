@@ -18,16 +18,16 @@ Once installed, the app lets you know when a new version is out: one click insta
 
 ## Features
 
-| Feature | What it does |
-| --- | --- |
-| **CSS layout** | Blocks, flexbox and grid, with padding, margins and gaps that behave as they do in the browser |
-| **Variables and presets** | Colors, spacing and other values in one place, with sets of values such as a dark theme |
-| **Components** | Reusable elements with variants, properties and instances |
-| **Breakpoints** | Different values below the screen widths you choose |
-| **History with branches** | Go back to any step, try another direction on a branch and merge it |
-| **AI agents** | Agents connected through MCP can read the document and draw in it |
-| **Design rules** | Written in the document, or loaded from files and from the web: they tell agents how to design there |
-| **Notes** | Comments on the canvas that stay attached to an element, for people and agents |
+| Feature                   | What it does                                                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| **CSS layout**            | Blocks, flexbox and grid, with padding, margins and gaps that behave as they do in the browser                                 |
+| **Variables and presets** | Colors, spacing and other values in one place, organized in presets such as light and dark themes                              |
+| **Components**            | Reusable elements with variants, properties and instances                                                                      |
+| **Breakpoints**           | Different values for different media queries                                                                                   |
+| **History with branches** | Rewind any change, try another idea on a branch and merge it if it convinces you                                               |
+| **AI agents**             | Agents connected through MCP read and edit the document                                                                        |
+| **Design rules**          | Written in the document, or loaded from files and from the web: they tell agents how to design or which UI standards to follow |
+| **Notes**                 | Comments on the canvas that stay attached to an element, for people and agents                                                 |
 
 ## Partial support
 
@@ -57,16 +57,16 @@ Una volta installata, l'app avvisa quando esce una versione nuova: un clic la in
 
 ### Funzioni principali
 
-| Funzione | Cosa fa |
-| --- | --- |
-| **Layout CSS** | Blocchi, flexbox e griglie, con padding, margini e gap che si comportano come nel browser |
-| **Variabili e preset** | Colori, spaziature e altri valori in un posto solo, con gruppi di valori come il tema scuro |
-| **Componenti** | Elementi riutilizzabili con varianti, proprietà e istanze |
-| **Soglie** | Valori diversi sotto le larghezze di schermo che scegli |
-| **Cronologia con rami** | Torni a qualunque passo, provi un'altra strada su un ramo e la unisci |
-| **Agenti AI** | Gli agenti collegati via MCP leggono il documento e ci disegnano |
-| **Regole di design** | Scritte nel documento, o caricate da file e dal web: dicono agli agenti come si disegna lì |
-| **Note** | Appunti sul canvas che restano legati a un elemento, per persone e agenti |
+| Funzione                | Cosa fa                                                                                                                 |
+| ----------------------- | ----------------------------------------------------------------------------------------------------------------------- |
+| **Layout CSS**          | Blocchi, flexbox e griglie, con padding, margini e gap che si comportano come nel browser                               |
+| **Variabili e preset**  | Colori, spaziature e altri valori in un posto solo, organizzati in preset come tema scuro/light                         |
+| **Componenti**          | Elementi riutilizzabili con varianti, proprietà e istanze                                                               |
+| **Soglie**              | Valori diversi per diverse media queries                                                                                |
+| **Cronologia con rami** | Riavvolgi qualunque modifica, provi un'altra proposta su un ramo e se ti convince la unisci                             |
+| **Agenti AI**           | Gli agenti collegati via MCP leggono e modificano il documento                                                          |
+| **Regole di design**    | Scritte nel documento, o caricate da file e dal web: dicono agli agenti come si progetta o quali standard UI rispettare |
+| **Note**                | Appunti sul canvas che restano legati a un elemento, per persone e agenti                                               |
 
 ### Supporto parziale
 
