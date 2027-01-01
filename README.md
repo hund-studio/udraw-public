@@ -2,7 +2,7 @@
 
 [Italiano](#italiano)
 
-uDraw is a desktop design app by [Hund Studio](https://www.hund.studio). What you draw follows the same rules as CSS, and AI agents can work on the document with you.
+uDraw is a desktop design app by [hund.studio](https://www.hund.studio). What you draw follows the same rules as CSS, and AI agents can work on the document with you.
 
 ## Download
 
@@ -41,7 +41,7 @@ These already work in part, and grow with each new version:
 
 ## Italiano
 
-uDraw è un'app desktop di design di [Hund Studio](https://www.hund.studio). Quello che disegni segue le stesse regole del CSS, e gli agenti AI possono lavorare al documento insieme a te.
+uDraw è un'app desktop di design di [hund.studio](https://www.hund.studio). Quello che disegni segue le stesse regole del CSS, e gli agenti AI possono lavorare al documento insieme a te.
 
 ### Scaricare uDraw
 
