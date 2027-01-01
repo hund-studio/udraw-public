@@ -60,9 +60,9 @@ Una volta installata, l'app avvisa quando esce una versione nuova: un clic la in
 | Funzione                | Cosa fa                                                                                                                 |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | **Layout CSS**          | Blocchi, flexbox e griglie, con padding, margini e gap che si comportano come nel browser                               |
-| **Variabili e preset**  | Colori, spaziature e altri valori in un posto solo, organizzati in preset come tema scuro/light                         |
+| **Variabili e preset**  | Colori, spaziature e altri valori in un posto solo, organizzati in preset come tema chiaro/scuro                        |
 | **Componenti**          | Elementi riutilizzabili con varianti, proprietà e istanze                                                               |
-| **Soglie**              | Valori diversi per diverse media queries                                                                                |
+| **Soglie**              | Valori diversi per diverse media query                                                                                  |
 | **Cronologia con rami** | Riavvolgi qualunque modifica, provi un'altra proposta su un ramo e se ti convince la unisci                             |
 | **Agenti AI**           | Gli agenti collegati via MCP leggono e modificano il documento                                                          |
 | **Regole di design**    | Scritte nel documento, o caricate da file e dal web: dicono agli agenti come si progetta o quali standard UI rispettare |
